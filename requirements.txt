@@ -1,0 +1,7 @@
+# Mujahid Foods POS - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+PyQt6>=6.6.0                # GUI framework (main window, dialogs, widgets)
+PyQt6-Charts>=6.6.0         # Charts for dashboard and reports (pie, bar, line)
+reportlab>=4.0.0            # PDF report generation
+Pillow>=10.0.0              # Image handling (icons / logos if used)
